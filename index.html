@@ -3,22 +3,33 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Warp speed Testing and DevOps. Cochrane's personal portfolio.">
-    <title>Warp speed Testing and DevOps</title>
+    <meta name="description" content="Warp Speed QA and DevOps. Cochrane's personal portfolio.">
+    <title>Warp Speed QA and DevOps</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./styles.css">
+    <link rel="alternate" hreflang="en" href="https://cochrane.cz/">
+    <link rel="alternate" hreflang="cs" href="https://cochrane.cz/cs/">
   </head>
-  <body>
+  <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header container" id="top">
+    <header class="site-header container">
       <a class="wordmark" href="./">
         <img src="./favicon.svg" width="32" height="32" alt="">
         cochrane.cz
       </a>
-      <nav aria-label="Main navigation">
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+        <svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" aria-label="Main navigation">
+
         <a href="#tech-stack">Stack</a>
-        <a href="#work">Work</a>
+        <a href="#work">Happy Clients</a>
+        <a href="#projects">My projects</a>
+        <a href="./about.html">About Me</a>
         <a href="https://github.com/Zippycz3ch">GitHub</a>
+        <a href="https://www.linkedin.com/in/zdenek-cochrane/">LinkedIn</a>
+        <a class="language-switch" href="./cs/" hreflang="cs" lang="cs" title="Česky"><span aria-hidden="true">🇨🇿</span> CZ</a>
       </nav>
     </header>
 
@@ -26,10 +37,10 @@
       <section class="hero" aria-labelledby="intro-heading">
         <div>
           <p class="eyebrow">Personal portfolio</p>
-          <h1 id="intro-heading">Warp speed <span>Testing and DevOps</span></h1>
+          <h1 id="intro-heading">Warp Speed <span>QA and DevOps</span></h1>
           <p class="intro">This is where I'll share my projects and what I learn along the way.</p>
           <a class="button" href="#work">
-            Selected work
+            Happy Clients
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M8 2v11m-4-4 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -45,17 +56,21 @@
           </g>
           <circle cx="180" cy="160" r="62" fill="var(--surface)" stroke="var(--secondary)"/>
           <path d="M207 130a40 40 0 1 0 0 60" fill="none" stroke="var(--accent)" stroke-width="12" stroke-linecap="round"/>
-          <circle cx="101" cy="119" r="5" fill="var(--accent)"/>
-          <circle cx="282" cy="206" r="3" fill="var(--blue)"/>
+          <g transform="translate(257 116)"><circle r="10" fill="#e5484d"/><path d="M-4 -4l8 8m0-8-8 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g>
+          <g transform="translate(180 48)"><circle r="10" fill="#30a46c"/><path d="M-4.5 0l3 3 5.5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+          <g transform="translate(126 129)"><circle r="10" fill="#e5484d"/><path d="M-4 -4l8 8m0-8-8 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g>
+          <g transform="translate(103 204)"><circle r="10" fill="#30a46c"/><path d="M-4.5 0l3 3 5.5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+          <g transform="translate(155 269)"><circle r="10" fill="#e5484d"/><path d="M-4 -4l8 8m0-8-8 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g>
+          <g transform="translate(277 216)"><circle r="10" fill="#30a46c"/><path d="M-4.5 0l3 3 5.5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
         </svg>
       </section>
 
       <section class="tech-stack" id="tech-stack" aria-labelledby="tech-stack-heading">
         <h2 id="tech-stack-heading">Tech stack</h2>
         <ul class="tech-grid" role="list">
-          <li class="tech-tile tech-tile--code">
-            <img class="tech-icon" src="./assets/tech/javascript.svg" width="36" height="36" alt="">
-            <span>JavaScript</span>
+          <li class="tech-tile tech-tile--infrastructure">
+            <img class="tech-icon" src="./assets/tech/ubuntu.svg" width="36" height="36" alt="">
+            <span>Ubuntu</span>
           </li>
           <li class="tech-tile tech-tile--code">
             <img class="tech-icon" src="./assets/tech/typescript.svg" width="36" height="36" alt="">
@@ -65,35 +80,35 @@
             <img class="tech-icon" src="./assets/tech/gitlab.svg" width="36" height="36" alt="">
             <span>GitLab</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--infrastructure">
             <img class="tech-icon" src="./assets/tech/docker.svg" width="36" height="36" alt="">
             <span>Docker</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--infrastructure">
             <img class="tech-icon" src="./assets/tech/kubernetes.svg" width="36" height="36" alt="">
             <span>Kubernetes</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--infrastructure">
             <img class="tech-icon" src="./assets/tech/raspberrypi.svg" width="36" height="36" alt="">
             <span>Raspberry Pi</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--observability">
             <img class="tech-icon" src="./assets/tech/prometheus.svg" width="36" height="36" alt="">
             <span>Prometheus</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--observability">
             <img class="tech-icon" src="./assets/tech/loki.svg" width="36" height="36" alt="">
             <span>Loki</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--observability">
             <img class="tech-icon" src="./assets/tech/grafana.svg" width="36" height="36" alt="">
             <span>Grafana</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--observability">
             <img class="tech-icon" src="./assets/tech/tempo.svg" width="36" height="36" alt="">
             <span>Tempo</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--observability">
             <img class="tech-icon" src="./assets/tech/mimir.svg" width="36" height="36" alt="">
             <span>Mimir</span>
           </li>
@@ -113,7 +128,7 @@
             <img class="tech-icon" src="./assets/tech/jenkins.svg" width="36" height="36" alt="">
             <span>Jenkins</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--observability">
             <img class="tech-icon" src="./assets/tech/influxdb.svg" width="36" height="36" alt="">
             <span>InfluxDB</span>
           </li>
@@ -121,31 +136,31 @@
             <img class="tech-icon" src="./assets/tech/bitbucket.svg" width="36" height="36" alt="">
             <span>Bitbucket</span>
           </li>
-          <li class="tech-tile tech-tile--code">
+          <li class="tech-tile tech-tile--ai">
             <img class="tech-icon" src="./assets/tech/claude.svg" width="36" height="36" alt="">
             <span>Claude</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--testing">
             <img class="tech-icon" src="./assets/tech/playwright.svg" width="36" height="36" alt="">
             <span>Playwright</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--testing">
             <img class="tech-icon" src="./assets/tech/k6.svg" width="36" height="36" alt="">
             <span>k6</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--testing">
             <img class="tech-icon" src="./assets/tech/postman.svg" width="36" height="36" alt="">
             <span>Postman</span>
           </li>
-          <li class="tech-tile">
-            <img class="tech-icon" src="./assets/tech/newman.svg" width="36" height="36" alt="">
-            <span>Newman</span>
+          <li class="tech-tile tech-tile--infrastructure">
+            <img class="tech-icon" src="./assets/tech/bitcoin.svg" width="36" height="36" alt="">
+            <span>Bitcoin</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--testing">
             <img class="tech-icon" src="./assets/tech/bruno.svg" width="36" height="36" alt="">
             <span>Bruno</span>
           </li>
-          <li class="tech-tile">
+          <li class="tech-tile tech-tile--testing">
             <img class="tech-icon" src="./assets/tech/appium.svg" width="36" height="36" alt="">
             <span>Appium</span>
           </li>
@@ -153,14 +168,77 @@
       </section>
 
       <section class="work" id="work" aria-labelledby="work-heading">
-        <h2 id="work-heading">Selected work</h2>
-        <p>Projects coming soon.</p>
+        <h2 id="work-heading">Happy Clients</h2>
+        <ul class="tech-grid" role="list">
+          <li class="tech-tile client-tile">
+            <img class="client-logo" src="./assets/raiffeisenbank.svg" width="48" height="48" alt="">
+            <span>Raiffeisenbank</span>
+          </li>
+          <li class="tech-tile client-tile">
+            <img class="client-logo client-logo--wordmark" src="./assets/myq.svg" width="120" height="39" alt="">
+            <span>MyQ</span>
+          </li>
+          <li class="tech-tile client-tile">
+            <img class="client-logo client-logo--wordmark" src="./assets/hartmann.svg" width="92" height="40" alt="">
+            <span>HARTMANN-RICO</span>
+          </li>
+          <li class="tech-tile client-tile">
+            <img class="client-logo client-logo--wordmark" src="./assets/tikit.svg" width="135" height="32" alt="">
+            <span>TIKIT</span>
+          </li>
+          <li class="tech-tile client-tile">
+            <img class="client-logo" src="./assets/monstermedia.svg" width="33" height="36" alt="">
+            <span>Monster Media</span>
+          </li>
+          <li class="tech-tile client-tile">
+            <img class="client-logo" src="./assets/fidlovacka.svg" width="36" height="36" alt="">
+            <span>Fidlovačka</span>
+          </li>
+          <li class="tech-tile client-tile">
+            <svg class="client-logo" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M18 29S4 21 4 12.5a7 7 0 0 1 14 0 7 7 0 0 1 14 0C32 21 18 29 18 29Z" fill="#ff5b6e" stroke="#ff5b6e" stroke-linejoin="round"/>
+            </svg>
+            <span>Hopefully you!</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="work" id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">My projects</h2>
+        <ul class="tech-grid" role="list">
+          <li class="tech-tile client-tile project-tile">
+            <a class="project-link" href="https://github.com/Zippycz3ch/k6-by-zippy" target="_blank" rel="noopener">
+              <img class="client-logo" src="./assets/tech/k6.svg" width="36" height="36" alt="">
+              <span>k6</span>
+            </a>
+          </li>
+          <li class="tech-tile client-tile project-tile">
+            <a class="project-link" href="https://github.com/Zippycz3ch/playwright-by-zippy" target="_blank" rel="noopener">
+              <img class="client-logo" src="./assets/tech/playwright.svg" width="36" height="36" alt="">
+              <span>Playwright</span>
+            </a>
+          </li>
+          <li class="tech-tile client-tile project-tile">
+            <a class="project-link" href="https://russianoil.goto42.cz/" target="_blank" rel="noopener">
+              <img class="client-logo" src="./assets/russian-oil.ico" width="36" height="36" alt="">
+              <span>RussianOil</span>
+            </a>
+          </li>
+          <li class="tech-tile client-tile project-tile">
+            <a class="project-link" href="https://swagger-body-fill.web.app/" target="_blank" rel="noopener">
+              <img class="client-logo client-logo--inset" src="./assets/swagger-body-fill.ico" width="36" height="36" alt="">
+              <span>Swagger Body Fill</span>
+            </a>
+          </li>
+        </ul>
       </section>
     </main>
 
     <footer class="site-footer container">
       <span>cochrane.cz</span>
+      <span>© 2024–2026</span>
       <a href="#top">Back to top</a>
     </footer>
+  <script src="./script.js" defer></script>
   </body>
 </html>

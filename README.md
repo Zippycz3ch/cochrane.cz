@@ -10,13 +10,21 @@ From the repository root, run:
 python3 -m http.server --bind 127.0.0.1 8000
 ```
 
-Open <http://127.0.0.1:8000/>. Edit [index.html](./index.html) to update the intro, change the tech stack tiles, or add projects.
+Open <http://127.0.0.1:8000/>. Edit [index.html](./index.html) to update the homepage, [about.html](./about.html) to update the about page, or change the tech stack and client tiles.
 
-The tech stack uses a responsive honeycomb layout with rounded hexagons: four rows on wider screens, with fewer tiles per row on smaller screens. Its observability tools include the LGTM stack (Loki, Grafana, Tempo, and Mimir) and Prometheus.
+Both pages have a LinkedIn contact link in the navigation.
 
-The [tech stack icons](./assets/tech/) are bundled locally. Most come from [Devicon v2.18.0](https://github.com/devicons/devicon/tree/v2.18.0) ([MIT license](./assets/tech/LICENSE-devicon.txt)). The Bash icon is a simplified SVG of the [official white Bash logo](https://github.com/odb/official-bash-logo/blob/e44dab9f89aadd410ff04825b2692eab16711211/assets/Logos/Icons/SVG/128x128_white.svg), copyright 2016 Free Software Foundation ([Free Art License 1.3](./assets/tech/LICENSE-bash.txt)). Appium uses [OpenJS Foundation artwork](https://github.com/openjs-foundation/artwork/tree/270575392800eb17a02612203f6f0d5868c634a7/projects/appium), InfluxDB uses the [InfluxData symbol](https://influxdata.github.io/branding/img/downloads/influxdata-logo--symbol--pool.svg), the Raspberry Pi icon is the Devicon original with its dark outline removed for the dark theme, and Newman uses a generic terminal icon.
+Czech translations are in [cs/index.html](./cs/index.html) and [cs/about.html](./cs/about.html). The EN/CZ link in the navigation switches between them, so update both languages when you change content.
+
+The tech stack and Happy Clients sections share a responsive honeycomb layout with rounded hexagons. The tech stack has four rows on wider screens, with fewer tiles per row on smaller screens. Its observability tools include the LGTM stack (Loki, Grafana, Tempo, and Mimir) and Prometheus.
+
+Tech stack tiles are color-coded by category: amber for languages and scripting, blue for infrastructure, lavender for CI/CD and source control, teal for observability, rose for testing, and gray for AI tools. Client tiles remain mint green.
+
+The [tech stack icons](./assets/tech/) are bundled locally. Most come from [Devicon v2.18.0](https://github.com/devicons/devicon/tree/v2.18.0) ([MIT license](./assets/tech/LICENSE-devicon.txt)). The Bash icon is a simplified SVG of the [official white Bash logo](https://github.com/odb/official-bash-logo/blob/e44dab9f89aadd410ff04825b2692eab16711211/assets/Logos/Icons/SVG/128x128_white.svg), copyright 2016 Free Software Foundation ([Free Art License 1.3](./assets/tech/LICENSE-bash.txt)). Appium uses [OpenJS Foundation artwork](https://github.com/openjs-foundation/artwork/tree/270575392800eb17a02612203f6f0d5868c634a7/projects/appium), InfluxDB uses the [InfluxData symbol](https://influxdata.github.io/branding/img/downloads/influxdata-logo--symbol--pool.svg), the Raspberry Pi icon is the Devicon original with its dark outline removed for the dark theme, and the Bitcoin icon comes from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bitcoin.svg) (public domain; Bitcoin marks are trademarked).
 
 Loki, Tempo, and Mimir use unmodified logos from Grafana Labs ([Loki](https://grafana.com/static/img/logos/logo-loki.svg), [Tempo](https://grafana.com/static/assets/img/logos/grafana-tempo.svg), [Mimir](https://grafana.com/static/img/logos/logo-mimir.svg)). Grafana Labs marks are trademarks of Grafana Labs and are used under its [trademark policy](https://grafana.com/trademark-policy/). This site is not affiliated with, endorsed, or sponsored by Grafana Labs.
+
+The Happy Clients section uses the [Raiffeisen Österreich logo from Wikimedia](https://de.wikipedia.org/wiki/Datei:Raiffeisen_%C3%96sterreich_logo.svg) and logos from the [MyQ](https://www.myq-solution.com/cs), [HARTMANN](https://www.hartmann.info/cs-cz), [TIKIT](https://tikit.cz/), [Monster Media](https://monstermedia.cz/), and [Divadlo Na Fidlovačce](https://www.fidlovacka.cz/) websites.
 
 ## Publish to GitHub Pages
 
